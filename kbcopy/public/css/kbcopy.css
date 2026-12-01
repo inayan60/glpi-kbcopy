@@ -1,0 +1,14 @@
+.kbcopy-reading pre {
+    padding: 2.75rem .75rem .75rem;
+    border: 1px solid var(--tblr-border-color, currentColor);
+    border-radius: var(--tblr-border-radius, .25rem);
+}
+.kbcopy-button {
+    position: fixed;
+    z-index: 10;
+    margin: 0;
+}
+@media print {
+    .kbcopy-button { display: none !important; }
+    .kbcopy-reading pre { padding-top: 1rem; }
+}
